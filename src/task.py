@@ -1,10 +1,5 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from .task import PortingTask
 
-
-@dataclass(frozen=True)
-class PortingTask:
-    title: str
-    detail: str
-    completed: bool = False
+__all__ = ['PortingTask']
